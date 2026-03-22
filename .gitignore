@@ -1,0 +1,8 @@
+run.log
+results.tsv
+__pycache__/
+*.pyc
+.env
+metrics.jsonl
+autoai_log.jsonl
+.claude/

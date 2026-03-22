@@ -1,0 +1,17 @@
+[project]
+name = "autoresearch-dgx"
+version = "0.1.0"
+description = "Autonomous ML research on Spark DGX (GB10) — powered by AutoAI"
+requires-python = ">=3.11"
+dependencies = [
+    "torch>=2.6",
+    "tiktoken",
+    "rustbpe",
+    "pyarrow",
+    "requests",
+    "claude-agent-sdk",
+    "anyio",
+]
+
+[project.scripts]
+autoai = "autoai:main"
